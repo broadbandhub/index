@@ -1,0 +1,28 @@
+name: rebuild
+
+# Asks the site to rebuild when the list changes. The site also rebuilds
+# on a clock, so without the token a change still appears within hours.
+on:
+  push:
+    branches: [main]
+    paths: [apps.yaml]
+
+permissions: {}
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ask the site to rebuild
+        env:
+          TOKEN: ${{ secrets.HUB_DISPATCH_TOKEN }}
+        run: |
+          if [ -z "$TOKEN" ]; then
+            echo "No dispatch token set. The site picks the change up at its next scheduled build."
+            exit 0
+          fi
+          curl --fail-with-body --silent --show-error --request POST \
+            --header "Authorization: Bearer $TOKEN" \
+            --header "Accept: application/vnd.github+json" \
+            --data '{"event_type":"index-changed"}' \
+            https://api.github.com/repos/broadbandhub/hub/dispatches
