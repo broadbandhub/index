@@ -3,5 +3,6 @@
 apiVersion: broadbandhub.io/v1alpha1
 kind: Index
 apps:
+  - repo: broadbandhub/app-sample-bufferbloat
   - repo: broadbandhub/app-sample-probe
   - repo: broadbandhub/app-sample-usp-metrics
