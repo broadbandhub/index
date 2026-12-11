@@ -11,7 +11,7 @@ this repository.
 
 ```yaml
 apps:
-  - repo: broadbandhub/probe
+  - repo: broadbandhub/app-sample-probe
 ```
 
 ## Getting listed

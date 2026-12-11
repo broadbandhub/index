@@ -3,4 +3,4 @@
 apiVersion: broadbandhub.io/v1alpha1
 kind: Index
 apps:
-  - repo: broadbandhub/probe
+  - repo: broadbandhub/app-sample-probe
