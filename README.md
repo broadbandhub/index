@@ -1,6 +1,6 @@
 # index
 
-The list of applications in the [broadbandhub](https://broadbandhub.io)
+The list of applications in the [cpecontainers](https://cpecontainers.io)
 catalogue: software that runs on broadband gateways.
 
 `apps.yaml` names GitHub repositories and nothing else. Everything the
@@ -11,7 +11,7 @@ this repository.
 
 ```yaml
 apps:
-  - repo: broadbandhub/app-sample-probe
+  - repo: cpecontainers/app-sample-probe
 ```
 
 ## Getting listed
@@ -21,7 +21,7 @@ order. The repository must be public, on github.com, and its latest
 release must carry:
 
 - `app.yaml` at the release tag, in the format the
-  [app template](https://github.com/broadbandhub/app-template) defines
+  [app template](https://github.com/cpecontainers/app-template) defines
 - a version in the tag, such as `v0.1.0`
 - `image.txt`, one line naming the image by digest
 - `SHA256SUMS`, with each binary it names attached to the release
@@ -45,13 +45,13 @@ carries an operator's name, a serial number, an address or a
 credential.
 
 Being listed is not an endorsement. The catalogue marks apps published
-by the broadbandhub organisation apart from everyone else's.
+by the cpecontainers organisation apart from everyone else's.
 
 ## Limitations
 
 - GitHub only. A repository hosted elsewhere cannot be listed.
 - One app per repository, and only its latest release is shown.
-- The formats are `broadbandhub.io/v1alpha1`, a draft, and may change.
+- The formats are `cpecontainers.io/v1alpha1`, a draft, and may change.
 
-broadbandhub is maintained by ispx and is not affiliated with the
+cpecontainers is maintained by ispx and is not affiliated with the
 Broadband Forum.

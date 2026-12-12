@@ -25,4 +25,4 @@ jobs:
             --header "Authorization: Bearer $TOKEN" \
             --header "Accept: application/vnd.github+json" \
             --data '{"event_type":"index-changed"}' \
-            https://api.github.com/repos/broadbandhub/hub/dispatches
+            https://api.github.com/repos/cpecontainers/hub/dispatches

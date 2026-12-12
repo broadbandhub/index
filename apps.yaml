@@ -1,11 +1,11 @@
-# The applications listed on broadbandhub.io.
+# The applications listed on cpecontainers.io.
 # One GitHub repository per entry, owner/name, in alphabetical order.
-apiVersion: broadbandhub.io/v1alpha1
+apiVersion: cpecontainers.io/v1alpha1
 kind: Index
 apps:
-  - repo: broadbandhub/app-sample-bufferbloat
-  - repo: broadbandhub/app-sample-parental-control
-  - repo: broadbandhub/app-sample-portal
-  - repo: broadbandhub/app-sample-probe
-  - repo: broadbandhub/app-sample-usp-metrics
+  - repo: cpecontainers/app-sample-bufferbloat
+  - repo: cpecontainers/app-sample-parental-control
+  - repo: cpecontainers/app-sample-portal
+  - repo: cpecontainers/app-sample-probe
+  - repo: cpecontainers/app-sample-usp-metrics
   - repo: ispx-limited/reflex
