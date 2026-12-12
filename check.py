@@ -17,7 +17,7 @@ REPO = re.compile(r"^[A-Za-z0-9](?:[A-Za-z0-9-]{0,37}[A-Za-z0-9])?/[A-Za-z0-9._-
 def lookup(repo):
     request = urllib.request.Request(
         f"https://api.github.com/repos/{repo}",
-        headers={"Accept": "application/vnd.github+json", "User-Agent": "broadbandhub-index"},
+        headers={"Accept": "application/vnd.github+json", "User-Agent": "cpecontainers-index"},
     )
     token = os.environ.get("GITHUB_TOKEN")
     if token:
@@ -38,8 +38,8 @@ def main():
     errors = []
     if not isinstance(document, dict) or set(document) != {"apiVersion", "kind", "apps"}:
         sys.exit("apps.yaml must hold apiVersion, kind and apps, and nothing else")
-    if document["apiVersion"] != "broadbandhub.io/v1alpha1" or document["kind"] != "Index":
-        errors.append("apiVersion must be broadbandhub.io/v1alpha1 and kind must be Index")
+    if document["apiVersion"] != "cpecontainers.io/v1alpha1" or document["kind"] != "Index":
+        errors.append("apiVersion must be cpecontainers.io/v1alpha1 and kind must be Index")
 
     apps = document["apps"]
     if not isinstance(apps, list):
